@@ -1,0 +1,29 @@
+//package Raya;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import org.junit.jupiter.api.Test;
+
+public class calciTest {
+
+    calci c = new calci();
+
+    @Test
+    void testAdd() {
+        assertEquals(10, c.add(5, 5));
+    }
+
+    @Test
+    void testSubtract() {
+        assertEquals(5, c.subtract(10, 5));
+    }
+
+    @Test
+    void testMultiply() {
+        assertEquals(25, c.multiply(5, 5));
+    }
+
+    @Test
+    void testDivide() {
+        assertEquals(5, c.divide(10, 2));
+    }
+}
